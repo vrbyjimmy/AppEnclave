@@ -6,7 +6,7 @@ namespace AppEnclave
 {
     public class TenantInstanceInfo
     {
-        public TenantInstance Instance { get; set; }
-        public string Key { get; set; }
+        public TenantInstance Instance { get; set; } = null!;
+        public string Key { get; set; } = null!;
     }
 }
