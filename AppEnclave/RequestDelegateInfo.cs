@@ -4,6 +4,6 @@ namespace AppEnclave;
 
 public class RequestDelegateInfo
 {
-    public RequestDelegate? Pipeline { get; set; }
-    public IServiceProvider? Provider { get; set; }
+    public RequestDelegate Pipeline { get; set; } = null!;
+    public IServiceProvider Provider { get; set; } = null!;
 }
